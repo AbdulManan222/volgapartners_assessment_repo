@@ -8,7 +8,7 @@ DURATION_SEC = 1
 
 
 def main() -> Path:
-    out = Path(__file__).resolve().parent.parent / "samples" / "test_silence.wav"
+    out = Path(__file__).resolve().parent.parent / "samples" / "harvard.wav"
     out.parent.mkdir(parents=True, exist_ok=True)
 
     n_frames = SAMPLE_RATE * DURATION_SEC
