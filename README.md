@@ -1,6 +1,11 @@
 # volgapartners_assessment_repo
 
 Audio ingestion and speech-to-text pipeline built with [OpenAI Whisper](https://github.com/openai/whisper). Validates input audio, transcribes to plain text, and returns timestamped segments for downstream NLP or analytics.
+## This is Loom Video in which I explained the code
+```
+https://www.loom.com/share/5e75e3e34a4444ee8dfafcc752e4e7cb
+
+```
 
 ## Project layout
 
